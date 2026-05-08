@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login SENAI</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #d60000, #8b0000);
+    }
+
+    .container{
+      width: 350px;
+      background: white;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      text-align: center;
+    }
+
+    .logo{
+      font-size: 40px;
+      font-weight: bold;
+      color: #d60000;
+      margin-bottom: 10px;
+      letter-spacing: 2px;
+    }
+
+    .subtitulo{
+      color: #555;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    h1{
+      margin-bottom: 25px;
+      color: #222;
+    }
+
+    .input-group{
+      text-align: left;
+      margin-bottom: 20px;
+    }
+
+    .input-group label{
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      color: #444;
+    }
+
+    .input-group input{
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .input-group input:focus{
+      border-color: #d60000;
+    }
+
+    button{
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      background: #d60000;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover{
+      background: #a80000;
+    }
+
+    .cadastro{
+      margin-top: 20px;
+      font-size: 14px;
+    }
+
+    .cadastro a{
+      text-decoration: none;
+      color: #d60000;
+      font-weight: bold;
+    }
+
+    .cadastro a:hover{
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="logo">SENAI</div>
+    <div class="subtitulo">Sistema de Login</div>
+
+    <h1>Entrar</h1>
+
+    <form action="/login" method="post">
+
+      <div class="input-group">
+        <label>Email</label>
+        <input type="email" name="email" placeholder="Digite seu email" required>
+      </div>
+
+      <div class="input-group">
+        <label>Senha</label>
+        <input type="password" name="senha" placeholder="Digite sua senha" required>
+      </div>
+
+      <button type="submit">Entrar</button>
+
+
+    </form>
+
+    <div class="cadastro">
+      Não possui conta?
+      <a href="/cadastro">Criar conta</a>
+    </div>
+
+  </div>
+
+</body>
+</html>

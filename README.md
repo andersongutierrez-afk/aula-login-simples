@@ -1,8 +1,7 @@
 # Iniciando o alembic
 no terminal:
-```bash
+bash
 python -m alembic initmigrations
-```
 
 # Apagar o valor da linha 89 - no arquivo alembic.init
 deixe assim:
@@ -23,11 +22,12 @@ config.set_main_option("sqlalchemy.url", os.getenv("DATABASE_URL"))
 target_metadata = Base.metadata
 
 # Gere a migrations com autogenerate
-```bash
+bash
 python -m alembic revision --autogenerate -m "Cria tabela usuario"
-```
 
 # Aplicar a migrations
 
-```bash
+bash
 python -m alembic upgrade head
+
+#

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Início - SENAI</title>
+
+  <style>
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: #f5f5f5;
+    }
+
+    /* HEADER */
+    header{
+      width: 100%;
+      background: #d60000;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    }
+
+    .logo{
+      font-size: 35px;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    nav a{
+      text-decoration: none;
+      color: white;
+      margin-left: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover{
+      color: #ffd4d4;
+    }
+
+    /* HERO */
+    .hero{
+      height: 350px;
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1471&auto=format&fit=crop');
+      background-size: cover;
+      background-position: center;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero-content h1{
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+
+    .hero-content p{
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+
+    .hero-content button{
+      padding: 14px 30px;
+      border: none;
+      border-radius: 8px;
+      background: #d60000;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero-content button:hover{
+      background: #a30000;
+    }
+
+    /* CARDS */
+    .cards{
+      width: 90%;
+      margin: 50px auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card{
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .card:hover{
+      transform: translateY(-5px);
+    }
+
+    .card h2{
+      color: #d60000;
+      margin-bottom: 15px;
+    }
+
+    .card p{
+      color: #555;
+      line-height: 1.5;
+    }
+
+    /* FOOTER */
+    footer{
+      margin-top: 50px;
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">SENAI</div>
+
+    <nav>
+      <a href="#">Início</a>
+      <a href="/login">Cursos</a>
+      <a href="/login">Projetos</a>
+      <a href="/login">Contato</a>
+       <!-- BOTÃO LOGIN -->
+    <a href="/login" class="btn-login">Login</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-content">
+      <h1>Bem-vindo ao SENAI</h1>
+
+      <p>
+        Plataforma de estudos, tecnologia e inovação.
+      </p>
+
+      <button>Explorar Cursos</button>
+    </div>
+
+  </section>
+
+  <!-- CARDS -->
+  <section class="cards">
+
+    <div class="card">
+      <h2>Desenvolvimento Web</h2>
+
+      <p>
+        Aprenda HTML, CSS, JavaScript e crie sites modernos.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Python</h2>
+
+      <p>
+        Desenvolva sistemas, APIs e automações usando Python.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Banco de Dados</h2>
+
+      <p>
+        Aprenda SQL, modelagem e integração com sistemas.
+      </p>
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 SENAI - Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
